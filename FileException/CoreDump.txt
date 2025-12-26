@@ -1,0 +1,1605 @@
+[357728.144980] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[357741.343001] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[357800.340042] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[357933.295113] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[358008.571446] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=4935 end=4936) time 405 us, min 2146, max 2159, scanline start 2126, end 2179
+[358133.498250] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[358198.268220] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[358534.288524] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=36478 end=36479) time 810 us, min 2146, max 2159, scanline start 2092, end 2147
+[359028.571871] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=66135 end=66136) time 823 us, min 2146, max 2159, scanline start 2057, end 2130
+[359134.571986] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=72495 end=72496) time 415 us, min 2146, max 2159, scanline start 2118, end 2172
+[359155.590169] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=36876 end=36877) time 413 us, min 2153, max 2159, scanline start 2141, end 2169
+[359169.339675] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359187.666662] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359188.236630] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359209.991663] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359217.753686] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359681.590693] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=52656 end=52657) time 411 us, min 2153, max 2159, scanline start 2139, end 2167
+[359784.956749] usb 2-4.3.4: USB disconnect, device number 48
+[359794.866931] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359796.871904] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359800.307924] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359804.028894] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359804.604883] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359811.731884] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359816.583942] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359825.742962] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359831.738972] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359832.878966] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359843.442881] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359845.321938] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359903.234993] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[359914.823730] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=59653 end=59654) time 623 us, min 2153, max 2159, scanline start 2128, end 2170
+[360125.433107] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360202.288125] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360282.917102] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360285.198152] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360288.044114] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360290.909134] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360291.484149] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360294.928105] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360296.647138] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360300.933066] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360301.218108] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360303.780065] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360304.640085] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360305.488196] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360309.758098] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360316.894075] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360320.598141] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360323.162127] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360323.732382] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360327.723131] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360332.304350] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360333.154095] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360336.571202] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360452.011228] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360546.995256] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360649.403263] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360666.404269] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360694.721333] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360718.271358] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360719.621389] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360723.131313] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360760.262554] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360789.011787] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360793.061372] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360799.271608] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360829.323043] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=174180 end=174181) time 821 us, min 2146, max 2159, scanline start 2079, end 2187
+[360830.321397] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[360899.442470] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361019.661489] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361048.581533] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361072.758624] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=94391 end=94392) time 414 us, min 2153, max 2159, scanline start 2143, end 2171
+[361078.348481] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361149.802493] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361206.944609] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361208.661556] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361487.433597] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361493.621687] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361496.433657] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361543.121673] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361558.429650] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361606.869788] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361659.789973] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=224008 end=224009) time 823 us, min 2146, max 2159, scanline start 2051, end 2159
+[361669.791585] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=112302 end=112303) time 816 us, min 2153, max 2159, scanline start 2105, end 2160
+[361671.089721] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361698.223732] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361719.415793] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361725.335816] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361800.615826] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361842.914849] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361843.206812] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361845.920794] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361851.397823] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361886.800805] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[361992.217928] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362041.722901] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362077.494351] [UFW6 BLOCK INPUT]: IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:86:dd SRC=0064:ff9b:0000:0000:0000:0000:a9c5:9608 DST=2a00:79e0:2e68:0008:dbc2:07c2:a2f1:9dd3 LEN=534 TC=96 HOPLIMIT=38 FLOWLBL=0 PROTO=TCP SPT=443 DPT=35606 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[362077.497363] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:86:dd SRC=0064:ff9b:0000:0000:0000:0000:a9c5:9608 DST=2a00:79e0:2e68:0008:dbc2:07c2:a2f1:9dd3 LEN=534 TC=96 HOPLIMIT=38 FLOWLBL=0 PROTO=TCP SPT=443 DPT=35606 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[362080.592922] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362110.211965] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362115.691464] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=125679 end=125680) time 418 us, min 2153, max 2159, scanline start 2147, end 2175
+[362119.188894] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362123.762970] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362127.474996] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362130.662428] [UFW6 BLOCK INPUT]: IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:86:dd SRC=0064:ff9b:0000:0000:0000:0000:a9c5:9608 DST=2a00:79e0:2e68:0008:dbc2:07c2:a2f1:9dd3 LEN=534 TC=96 HOPLIMIT=39 FLOWLBL=0 PROTO=TCP SPT=443 DPT=36364 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[362130.665454] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:86:dd SRC=0064:ff9b:0000:0000:0000:0000:a9c5:9608 DST=2a00:79e0:2e68:0008:dbc2:07c2:a2f1:9dd3 LEN=534 TC=96 HOPLIMIT=39 FLOWLBL=0 PROTO=TCP SPT=443 DPT=36364 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[362131.500958] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362134.916886] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362137.752919] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362196.068938] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362230.771969] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362274.991769] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=260920 end=260921) time 431 us, min 2146, max 2159, scanline start 2130, end 2186
+[362328.658143] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=132068 end=132069) time 414 us, min 2153, max 2159, scanline start 2144, end 2172
+[362393.910040] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362400.769021] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362432.963032] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362434.338055] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362515.669269] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362517.223046] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362542.453401] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[362627.591072] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=141036 end=141037) time 814 us, min 2153, max 2159, scanline start 2112, end 2167
+[362738.891025] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=144375 end=144376) time 417 us, min 2153, max 2159, scanline start 2133, end 2162
+[362877.960161] i915 0000:00:02.0: Invalid PCI ROM header signature: expecting 0xaa55, got 0x0000
+[362940.104287] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363048.874566] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=307353 end=307354) time 416 us, min 2146, max 2159, scanline start 2116, end 2170
+[363078.591159] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=154566 end=154567) time 406 us, min 2153, max 2159, scanline start 2135, end 2162
+[363136.046372] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363150.361561] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=172.16.255.1 DST=100.72.60.113 LEN=973 TOS=0x00 PREC=0x80 TTL=53 ID=7460 DF PROTO=UDP SPT=53 DPT=47733 LEN=953 
+[363229.150434] usb 1-4: USB disconnect, device number 91
+[363229.150946] usb 1-4.3: USB disconnect, device number 92
+[363229.152967] usb 1-4.4: USB disconnect, device number 93
+[363229.479343] usb 1-4: new high-speed USB device number 96 using xhci_hcd
+[363229.621170] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[363229.621972] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[363229.622664] usb 1-4: Product: USB2.0 Hub             
+[363229.623163] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[363229.626010] hub 1-4:1.0: USB hub found
+[363229.626671] hub 1-4:1.0: 4 ports detected
+[363230.343349] usb 1-4.3: new high-speed USB device number 97 using xhci_hcd
+[363230.485224] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[363230.486046] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[363230.486772] usb 1-4.3: Product: USB2.0 Hub             
+[363230.487315] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[363230.490765] hub 1-4.3:1.0: USB hub found
+[363230.491611] hub 1-4.3:1.0: 4 ports detected
+[363230.743346] usb 1-4.4: new low-speed USB device number 98 using xhci_hcd
+[363230.899970] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[363230.900847] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[363230.901564] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[363230.902086] usb 1-4.4: Manufacturer: PixArt
+[363230.909173] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.001A/input/input45
+[363230.911127] hid-generic 0003:17EF:608D.001A: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[363233.888389] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363238.856411] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363466.492470] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363725.716582] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363733.733648] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363738.319562] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363738.893631] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[363745.489662] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364043.515687] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364048.642687] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364049.795711] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364053.213694] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364056.076706] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364061.215783] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364061.790722] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364064.373752] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364064.550756] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364064.938801] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364065.506692] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364066.356802] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364067.502754] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364068.356728] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364072.346071] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364077.221697] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364078.650725] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364083.210788] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364083.521789] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364090.340779] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364090.920736] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364093.481710] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364094.339752] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364095.769789] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364096.256824] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364098.329723] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364099.469766] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364100.613735] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364101.470753] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364102.041702] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364105.194772] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364105.481767] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364108.609712] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364108.899792] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364109.470726] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364109.754736] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364112.326759] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364113.469762] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364114.609758] Bluetooth: hci0: Unknown advertising packet type: 0x20
+[364116.619804] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364120.591836] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=185826 end=185827) time 418 us, min 2153, max 2159, scanline start 2134, end 2162
+[364121.767765] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364122.712740] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364123.192752] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364124.626707] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364124.912737] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364127.496755] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364129.209724] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364129.496735] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364129.781703] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364137.780707] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364142.625719] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364146.321773] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364146.886746] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364152.859587] systemd-sysv-generator[426700]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[364152.861877] systemd-sysv-generator[426700]: Please update package to include a native systemd unit file.
+[364152.862826] systemd-sysv-generator[426700]: ! This compatibility logic is deprecated, expect removal soon. !
+[364152.877069] systemd-sysv-generator[426700]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[364152.878523] systemd-sysv-generator[426700]: Please update package to include a native systemd unit file.
+[364152.879522] systemd-sysv-generator[426700]: ! This compatibility logic is deprecated, expect removal soon. !
+[364152.880703] systemd-sysv-generator[426700]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[364152.882178] systemd-sysv-generator[426700]: Please update package to include a native systemd unit file.
+[364152.883131] systemd-sysv-generator[426700]: ! This compatibility logic is deprecated, expect removal soon. !
+[364154.308725] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364156.315822] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364156.887763] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364161.179729] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364162.039145] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364163.456757] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364164.315331] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364166.038271] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364169.463837] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364170.319834] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364174.032797] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364176.035737] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364176.894741] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364184.611830] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364186.039790] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364187.470931] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364188.885943] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364192.302844] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364193.734952] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364194.317800] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364195.459798] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364198.327789] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364204.616801] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364204.901759] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364209.194820] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364210.061833] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364215.473840] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364224.918756] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364230.633786] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364231.782848] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364232.066806] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364232.635796] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364233.202821] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364234.066848] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364236.347766] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364238.343817] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364239.203800] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364242.373804] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364245.496828] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364248.348846] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364249.502867] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364249.819845] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364250.361777] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364251.216753] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364252.072800] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364253.789791] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364254.643843] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364255.220864] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364256.347757] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364256.716852] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364262.326783] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364262.904751] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364263.189780] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364264.333804] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364267.206818] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364271.184834] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364275.495836] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364276.913868] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364279.229819] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364286.046839] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364287.184816] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364295.438820] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364300.012868] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364300.325858] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364304.282825] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364304.565835] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364307.136910] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364312.002866] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364312.933843] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364314.282885] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364315.715831] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364317.146875] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364323.736851] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364330.308830] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364332.302831] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364334.876934] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364336.311861] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364336.886838] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364338.602889] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364339.173021] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364339.457815] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364341.172907] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364345.759882] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364351.175911] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364351.743881] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364354.318861] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364356.039795] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364357.179869] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364381.465933] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364426.140959] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364462.274919] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364482.852314] usb 1-4: USB disconnect, device number 96
+[364482.853482] usb 1-4.3: USB disconnect, device number 97
+[364482.855767] usb 1-4.4: USB disconnect, device number 98
+[364483.384317] usb 1-4: new high-speed USB device number 99 using xhci_hcd
+[364483.526213] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[364483.527030] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[364483.527736] usb 1-4: Product: USB2.0 Hub             
+[364483.528283] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[364483.534292] hub 1-4:1.0: USB hub found
+[364483.534958] hub 1-4:1.0: 4 ports detected
+[364484.254844] usb 1-4.3: new high-speed USB device number 100 using xhci_hcd
+[364484.398144] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[364484.398964] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[364484.399669] usb 1-4.3: Product: USB2.0 Hub             
+[364484.400180] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[364484.402268] hub 1-4.3:1.0: USB hub found
+[364484.402976] hub 1-4.3:1.0: 4 ports detected
+[364484.652304] usb 1-4.4: new low-speed USB device number 101 using xhci_hcd
+[364484.802469] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[364484.803303] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[364484.804026] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[364484.804668] usb 1-4.4: Manufacturer: PixArt
+[364484.819512] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.001B/input/input46
+[364484.821409] hid-generic 0003:17EF:608D.001B: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[364520.504056] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364566.218030] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364566.793024] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364715.217053] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364730.150058] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364730.980059] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364769.656096] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364783.401068] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364790.277125] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[364968.445167] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365152.788314] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365200.848296] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365207.598258] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365214.510256] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365215.365233] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365216.220278] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365218.785297] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365219.350224] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365219.632247] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365221.339253] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365224.491243] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365228.210259] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365228.784259] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365230.216276] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365233.080261] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365236.509238] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365237.084219] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365237.371290] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365237.942245] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365241.645291] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365242.218214] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365242.789257] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365243.917228] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365244.520258] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365246.201246] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365247.055210] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365248.474219] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365250.483244] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365251.108248] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365251.619215] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365252.183225] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365252.958258] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365253.631232] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365254.767283] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365255.342205] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365257.915213] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365259.060245] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365259.344587] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365261.638295] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365265.919314] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365266.204270] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365305.027232] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365320.498249] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365320.786332] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365325.587275] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365328.477342] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365337.197325] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365378.414349] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365432.237594] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365457.347392] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365475.833383] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365540.364472] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365542.396428] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365559.136450] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365560.732445] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365561.021458] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365616.471464] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365625.016435] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365634.466496] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365655.526434] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365667.676444] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365684.956492] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365686.576525] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365716.546471] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365742.466444] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365747.596532] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365762.446542] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365771.086520] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365778.916525] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365858.403582] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365884.638593] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365886.977496] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365914.555589] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[365946.195632] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[366005.669597] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[366040.809157] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=486869 end=486870) time 428 us, min 2146, max 2159, scanline start 2110, end 2167
+[366086.875874] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=489633 end=489634) time 813 us, min 2146, max 2159, scanline start 2067, end 2122
+[366096.386607] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[366174.767654] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[366331.721871] usb 1-4: USB disconnect, device number 99
+[366331.723324] usb 1-4.3: USB disconnect, device number 100
+[366331.724970] usb 1-4.4: USB disconnect, device number 101
+[366332.033816] usb 1-4: new high-speed USB device number 102 using xhci_hcd
+[366332.175508] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[366332.176310] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[366332.177004] usb 1-4: Product: USB2.0 Hub             
+[366332.177503] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[366332.180200] hub 1-4:1.0: USB hub found
+[366332.180722] hub 1-4:1.0: 4 ports detected
+[366332.885784] usb 1-4.3: new high-speed USB device number 103 using xhci_hcd
+[366333.027759] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[366333.028574] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[366333.029286] usb 1-4.3: Product: USB2.0 Hub             
+[366333.029866] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[366333.031827] hub 1-4.3:1.0: USB hub found
+[366333.032521] hub 1-4.3:1.0: 4 ports detected
+[366333.281768] usb 1-4.4: new low-speed USB device number 104 using xhci_hcd
+[366333.430746] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[366333.431563] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[366333.432270] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[366333.432788] usb 1-4.4: Manufacturer: PixArt
+[366333.443453] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.001C/input/input47
+[366333.445141] hid-generic 0003:17EF:608D.001C: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[366348.051462] usb 1-4: USB disconnect, device number 102
+[366348.051983] usb 1-4.3: USB disconnect, device number 103
+[366348.053642] usb 1-4.4: USB disconnect, device number 104
+[366348.373793] usb 1-4: new high-speed USB device number 105 using xhci_hcd
+[366348.497859] usb 1-4: Device not responding to setup address.
+[366348.709915] usb 1-4: Device not responding to setup address.
+[366348.913853] usb 1-4: device not accepting address 105, error -71
+[366349.929873] usb 2-4: USB disconnect, device number 45
+[366349.930381] usb 2-4.3: USB disconnect, device number 46
+[366362.079886] wlp0s20f3: deauthenticating from 30:86:2d:6a:02:90 by local choice (Reason: 3=DEAUTH_LEAVING)
+[366366.973853] PM: suspend entry (s2idle)
+[366366.981505] Filesystems sync: 0.007 seconds
+[366367.012367] Freezing user space processes
+[366367.016268] Freezing user space processes completed (elapsed 0.003 seconds)
+[366367.016951] OOM killer disabled.
+[366367.017276] Freezing remaining freezable tasks
+[366367.019765] Freezing remaining freezable tasks completed (elapsed 0.002 seconds)
+[366367.020489] printk: Suspending console(s) (use no_console_suspend to debug)
+[366367.117133] e1000e: EEE TX LPI TIMER: 00000011
+[366367.226147] ACPI: EC: interrupt blocked
+[366367.227562] intel_pch_thermal 0000:00:12.0: CPU-PCH is cool [61C]
+[427512.559945] typec port0-partner: PM: parent port0 should not be sleeping
+[427513.197358] ACPI: EC: interrupt unblocked
+[427515.011662] mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+[427515.017176] OOM killer enabled.
+[427515.017498] Restarting tasks ... done.
+[427515.028333] random: crng reseeded on system resumption
+[427515.139638] usb 2-4: new SuperSpeed USB device number 49 using xhci_hcd
+[427515.158746] usb 2-4: New USB device found, idVendor=2109, idProduct=0817, bcdDevice=90.24
+[427515.159646] usb 2-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427515.160700] usb 2-4: Product: USB3.0 Hub             
+[427515.161379] usb 2-4: Manufacturer: VIA Labs, Inc.         
+[427515.168507] hub 2-4:1.0: USB hub found
+[427515.169273] hub 2-4:1.0: 4 ports detected
+[427515.191912] PM: suspend exit
+[427515.727794] usb 2-4.3: new SuperSpeed USB device number 50 using xhci_hcd
+[427515.746917] usb 2-4.3: New USB device found, idVendor=2109, idProduct=0817, bcdDevice=90.24
+[427515.747773] usb 2-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427515.748490] usb 2-4.3: Product: USB3.0 Hub             
+[427515.749014] usb 2-4.3: Manufacturer: VIA Labs, Inc.         
+[427515.761952] hub 2-4.3:1.0: USB hub found
+[427515.762853] hub 2-4.3:1.0: 4 ports detected
+[427516.143537] usb 1-4: new high-speed USB device number 107 using xhci_hcd
+[427516.744380] e1000e 0000:00:1f.6 enp0s31f6: NIC Link is Down
+[427517.359556] usb 1-4: device descriptor read/64, error -71
+[427517.795690] usb 1-4: device descriptor read/64, error -71
+[427518.023565] usb 1-4: new high-speed USB device number 108 using xhci_hcd
+[427518.165542] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427518.166364] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427518.167065] usb 1-4: Product: USB2.0 Hub             
+[427518.167611] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427518.171959] hub 1-4:1.0: USB hub found
+[427518.172683] hub 1-4:1.0: 4 ports detected
+[427518.187817] usb 1-4: USB disconnect, device number 108
+[427518.551538] usb 1-4: new high-speed USB device number 109 using xhci_hcd
+[427518.693409] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427518.694237] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427518.694944] usb 1-4: Product: USB2.0 Hub             
+[427518.695511] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427518.698366] hub 1-4:1.0: USB hub found
+[427518.699591] hub 1-4:1.0: 4 ports detected
+[427519.431506] usb 1-4.3: new high-speed USB device number 110 using xhci_hcd
+[427519.593884] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427519.595898] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427519.596802] usb 1-4.3: Product: USB2.0 Hub             
+[427519.597322] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[427519.599656] hub 1-4.3:1.0: USB hub found
+[427519.602749] hub 1-4.3:1.0: 4 ports detected
+[427519.859512] usb 1-4.4: new low-speed USB device number 111 using xhci_hcd
+[427520.028617] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[427520.029474] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427520.030194] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[427520.030726] usb 1-4.4: Manufacturer: PixArt
+[427520.040373] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.001D/input/input48
+[427520.045033] hid-generic 0003:17EF:608D.001D: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[427521.549736] wlp0s20f3: authenticate with 30:86:2d:6a:02:90 (local address=40:1c:83:ca:d1:13)
+[427521.555774] wlp0s20f3: send auth to 30:86:2d:6a:02:90 (try 1/3)
+[427521.584499] wlp0s20f3: authenticated
+[427521.599051] wlp0s20f3: associate with 30:86:2d:6a:02:90 (try 1/3)
+[427521.602609] wlp0s20f3: RX AssocResp from 30:86:2d:6a:02:90 (capab=0x1511 status=0 aid=6)
+[427521.611968] wlp0s20f3: associated
+[427521.691961] wlp0s20f3: Limiting TX power to 24 (24 - 0) dBm as advertised by 30:86:2d:6a:02:90
+[427548.927444] usb 1-4: USB disconnect, device number 109
+[427548.928036] usb 1-4.3: USB disconnect, device number 110
+[427548.932230] usb 1-4.4: USB disconnect, device number 111
+[427549.619557] usb 1-4: new high-speed USB device number 112 using xhci_hcd
+[427549.757483] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427549.758309] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427549.759018] usb 1-4: Product: USB2.0 Hub             
+[427549.759625] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427549.762308] hub 1-4:1.0: USB hub found
+[427549.763547] hub 1-4:1.0: 4 ports detected
+[427550.499597] usb 1-4.3: new high-speed USB device number 113 using xhci_hcd
+[427550.641550] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427550.642381] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427550.643100] usb 1-4.3: Product: USB2.0 Hub             
+[427550.643698] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[427550.646010] hub 1-4.3:1.0: USB hub found
+[427550.647145] hub 1-4.3:1.0: 4 ports detected
+[427550.907695] usb 1-4.4: new low-speed USB device number 114 using xhci_hcd
+[427551.057446] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[427551.058279] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427551.059007] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[427551.059625] usb 1-4.4: Manufacturer: PixArt
+[427551.080612] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.001E/input/input49
+[427551.082492] hid-generic 0003:17EF:608D.001E: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[427551.753464] usb 1-4: USB disconnect, device number 112
+[427551.762504] usb 1-4.3: USB disconnect, device number 113
+[427551.766609] usb 1-4.4: USB disconnect, device number 114
+[427552.855556] usb 1-4: new high-speed USB device number 115 using xhci_hcd
+[427552.997364] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427552.998178] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427552.998894] usb 1-4: Product: USB2.0 Hub             
+[427552.999405] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427553.004344] hub 1-4:1.0: USB hub found
+[427553.004992] hub 1-4:1.0: 4 ports detected
+[427553.731567] usb 1-4.3: new high-speed USB device number 116 using xhci_hcd
+[427553.889356] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427553.890182] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427553.890893] usb 1-4.3: Product: USB2.0 Hub             
+[427553.891411] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[427553.893604] hub 1-4.3:1.0: USB hub found
+[427553.894148] hub 1-4.3:1.0: 4 ports detected
+[427554.147564] usb 1-4.4: new low-speed USB device number 117 using xhci_hcd
+[427554.296054] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[427554.296880] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427554.297593] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[427554.298120] usb 1-4.4: Manufacturer: PixArt
+[427554.306247] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.001F/input/input50
+[427554.312098] hid-generic 0003:17EF:608D.001F: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[427554.977302] usb 1-4: USB disconnect, device number 115
+[427554.977828] usb 1-4.3: USB disconnect, device number 116
+[427554.980159] usb 1-4.4: USB disconnect, device number 117
+[427555.319600] usb 1-4: new high-speed USB device number 118 using xhci_hcd
+[427555.465007] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427555.465822] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427555.466525] usb 1-4: Product: USB2.0 Hub             
+[427555.467032] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427555.469606] hub 1-4:1.0: USB hub found
+[427555.470286] hub 1-4:1.0: 4 ports detected
+[427555.591605] usb 1-4: USB disconnect, device number 118
+[427556.019563] usb 1-4: new high-speed USB device number 119 using xhci_hcd
+[427556.169319] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427556.170128] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427556.170825] usb 1-4: Product: USB2.0 Hub             
+[427556.171327] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427556.179435] hub 1-4:1.0: USB hub found
+[427556.183578] hub 1-4:1.0: 4 ports detected
+[427556.449438] usb 1-4: USB disconnect, device number 119
+[427557.831556] usb 1-4: new high-speed USB device number 120 using xhci_hcd
+[427557.969938] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427557.970752] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427557.971453] usb 1-4: Product: USB2.0 Hub             
+[427557.972004] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427557.979567] hub 1-4:1.0: USB hub found
+[427557.980242] hub 1-4:1.0: 4 ports detected
+[427558.284810] usb 1-4: USB disconnect, device number 120
+[427558.587623] usb 1-4: new high-speed USB device number 121 using xhci_hcd
+[427558.733245] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427558.734058] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427558.734776] usb 1-4: Product: USB2.0 Hub             
+[427558.735285] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427558.739936] hub 1-4:1.0: USB hub found
+[427558.740546] hub 1-4:1.0: 4 ports detected
+[427559.067822] usb 1-4: USB disconnect, device number 121
+[427559.359693] usb 1-4: new high-speed USB device number 122 using xhci_hcd
+[427559.497573] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427559.498387] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427559.499096] usb 1-4: Product: USB2.0 Hub             
+[427559.499672] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427559.504775] hub 1-4:1.0: USB hub found
+[427559.505362] hub 1-4:1.0: 4 ports detected
+[427560.227631] usb 1-4.3: new high-speed USB device number 123 using xhci_hcd
+[427560.365369] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427560.366200] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427560.366922] usb 1-4.3: Product: USB2.0 Hub             
+[427560.367446] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[427560.370186] hub 1-4.3:1.0: USB hub found
+[427560.370871] hub 1-4.3:1.0: 4 ports detected
+[427560.612220] usb 1-4: USB disconnect, device number 122
+[427560.623571] usb 1-4.4: new low-speed USB device number 124 using xhci_hcd
+[427560.624963] usb 1-4-port4: attempt power cycle
+[427561.727970] usb 1-4.3: USB disconnect, device number 123
+[427561.983572] usb 1-4: new high-speed USB device number 7 using xhci_hcd
+[427562.129520] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427562.130334] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427562.131033] usb 1-4: Product: USB2.0 Hub             
+[427562.131606] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427562.135358] hub 1-4:1.0: USB hub found
+[427562.139563] hub 1-4:1.0: 4 ports detected
+[427562.855587] usb 1-4.3: new high-speed USB device number 8 using xhci_hcd
+[427563.001554] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427563.002386] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427563.003108] usb 1-4.3: Product: USB2.0 Hub             
+[427563.003721] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[427563.005947] hub 1-4.3:1.0: USB hub found
+[427563.006623] hub 1-4.3:1.0: 4 ports detected
+[427563.259575] usb 1-4.4: new low-speed USB device number 9 using xhci_hcd
+[427563.408338] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[427563.409166] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427563.409881] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[427563.410408] usb 1-4.4: Manufacturer: PixArt
+[427563.420974] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.0020/input/input51
+[427563.423148] hid-generic 0003:17EF:608D.0020: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[427564.167708] usb 1-4: USB disconnect, device number 7
+[427564.168226] usb 1-4.3: USB disconnect, device number 8
+[427564.172231] usb 1-4.4: USB disconnect, device number 9
+[427564.539577] usb 1-4: new full-speed USB device number 10 using xhci_hcd
+[427574.203580] usb 1-4: new high-speed USB device number 11 using xhci_hcd
+[427574.813754] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427574.814567] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427574.815269] usb 1-4: Product: USB2.0 Hub             
+[427574.815825] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427574.820587] hub 1-4:1.0: USB hub found
+[427574.821265] hub 1-4:1.0: 4 ports detected
+[427575.226480] usb 1-4: USB disconnect, device number 11
+[427575.859586] usb 1-4: new high-speed USB device number 12 using xhci_hcd
+[427577.411591] usb 1-4: new high-speed USB device number 13 using xhci_hcd
+[427577.553452] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427577.554264] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427577.554965] usb 1-4: Product: USB2.0 Hub             
+[427577.555469] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427577.568975] hub 1-4:1.0: USB hub found
+[427577.570532] hub 1-4:1.0: 4 ports detected
+[427578.119605] usb 1-4: USB disconnect, device number 13
+[427578.423598] usb 1-4: new high-speed USB device number 14 using xhci_hcd
+[427578.569564] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427578.570377] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427578.571077] usb 1-4: Product: USB2.0 Hub             
+[427578.571630] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427578.574167] hub 1-4:1.0: USB hub found
+[427578.575617] hub 1-4:1.0: 4 ports detected
+[427579.327590] usb 1-4.3: new high-speed USB device number 15 using xhci_hcd
+[427579.362979] usb 1-4: USB disconnect, device number 14
+[427579.363526] usb 1-4-port3: cannot reset (err = -71)
+[427579.364389] usb 1-4-port3: attempt power cycle
+[427580.723594] usb 1-4: new high-speed USB device number 19 using xhci_hcd
+[427580.865490] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427580.866307] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427580.867013] usb 1-4: Product: USB2.0 Hub             
+[427580.867522] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427580.873109] hub 1-4:1.0: USB hub found
+[427580.873708] hub 1-4:1.0: 4 ports detected
+[427581.185074] usb 1-4: USB disconnect, device number 19
+[427581.479595] usb 1-4: new high-speed USB device number 20 using xhci_hcd
+[427581.621454] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427581.622266] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427581.622964] usb 1-4: Product: USB2.0 Hub             
+[427581.623468] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427581.628298] hub 1-4:1.0: USB hub found
+[427581.628919] hub 1-4:1.0: 4 ports detected
+[427582.101593] usb 1-4: USB disconnect, device number 20
+[427592.769005] i915 0000:00:02.0: Invalid PCI ROM header signature: expecting 0xaa55, got 0x0000
+[427600.347663] usb 1-4: new high-speed USB device number 21 using xhci_hcd
+[427600.671703] usb 1-4: device descriptor read/64, error -71
+[427601.875604] usb 1-4: new high-speed USB device number 22 using xhci_hcd
+[427602.021644] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427602.022458] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427602.023157] usb 1-4: Product: USB2.0 Hub             
+[427602.023705] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427602.029141] hub 1-4:1.0: USB hub found
+[427602.032224] hub 1-4:1.0: 4 ports detected
+[427602.759640] usb 1-4.3: new high-speed USB device number 23 using xhci_hcd
+[427602.909789] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427602.910622] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427602.911341] usb 1-4.3: Product: USB2.0 Hub             
+[427602.912059] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[427602.914385] hub 1-4.3:1.0: USB hub found
+[427602.918313] hub 1-4.3:1.0: 4 ports detected
+[427603.167628] usb 1-4.4: new low-speed USB device number 24 using xhci_hcd
+[427603.322207] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[427603.323037] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427603.323812] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[427603.324348] usb 1-4.4: Manufacturer: PixArt
+[427603.332456] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.0021/input/input52
+[427603.335435] hid-generic 0003:17EF:608D.0021: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[427710.245876] usb 1-4: USB disconnect, device number 22
+[427710.246395] usb 1-4.3: USB disconnect, device number 23
+[427710.248322] usb 1-4.4: USB disconnect, device number 24
+[427710.579725] usb 1-4: new high-speed USB device number 25 using xhci_hcd
+[427710.719579] usb 1-4: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427710.720403] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427710.721102] usb 1-4: Product: USB2.0 Hub             
+[427710.721604] usb 1-4: Manufacturer: VIA Labs, Inc.         
+[427710.728748] hub 1-4:1.0: USB hub found
+[427710.729332] hub 1-4:1.0: 4 ports detected
+[427711.455710] usb 1-4.3: new high-speed USB device number 26 using xhci_hcd
+[427711.593530] usb 1-4.3: New USB device found, idVendor=2109, idProduct=2817, bcdDevice=90.24
+[427711.594361] usb 1-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427711.595082] usb 1-4.3: Product: USB2.0 Hub             
+[427711.595608] usb 1-4.3: Manufacturer: VIA Labs, Inc.         
+[427711.601359] hub 1-4.3:1.0: USB hub found
+[427711.602115] hub 1-4.3:1.0: 4 ports detected
+[427711.847722] usb 1-4.4: new low-speed USB device number 27 using xhci_hcd
+[427711.992272] usb 1-4.4: New USB device found, idVendor=17ef, idProduct=608d, bcdDevice= 1.00
+[427711.993105] usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[427711.993828] usb 1-4.4: Product: Lenovo USB Optical Mouse
+[427711.994362] usb 1-4.4: Manufacturer: PixArt
+[427712.009155] input: PixArt Lenovo USB Optical Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4.4/1-4.4:1.0/0003:17EF:608D.0022/input/input53
+[427712.011254] hid-generic 0003:17EF:608D.0022: input,hidraw7: USB HID v1.11 Mouse [PixArt Lenovo USB Optical Mouse] on usb-0000:00:14.0-4.4/input0
+[427712.988866] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[427894.536597] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=11136 end=11137) time 424 us, min 2153, max 2159, scanline start 2149, end 2178
+[427944.519875] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=25258 end=25259) time 578 us, min 2146, max 2159, scanline start 2108, end 2162
+[427955.535574] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=12966 end=12967) time 414 us, min 2153, max 2159, scanline start 2139, end 2167
+[427965.536147] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=13266 end=13267) time 409 us, min 2153, max 2159, scanline start 2147, end 2175
+[428685.170295] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[428799.253349] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[429260.542575] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[429523.409681] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[430990.917467] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=78304 end=78305) time 431 us, min 2146, max 2159, scanline start 2116, end 2173
+[431027.783495] usb 2-4: reset SuperSpeed USB device number 49 using xhci_hcd
+[431028.375553] usb 2-4.3: reset SuperSpeed USB device number 50 using xhci_hcd
+[431038.067486] usb 2-4.3.4: new SuperSpeed USB device number 51 using xhci_hcd
+[431038.085680] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[431038.086508] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[431038.087261] usb 2-4.3.4: Product: SAMSUNG_Android
+[431038.087728] usb 2-4.3.4: Manufacturer: SAMSUNG
+[431038.088173] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[431087.134587] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=84077 end=84078) time 819 us, min 2146, max 2159, scanline start 2064, end 2171
+[431117.646057] usb 2-4.3.4: USB disconnect, device number 51
+[431147.569010] usb 2-4.3.4: new SuperSpeed USB device number 52 using xhci_hcd
+[431147.588269] usb 2-4.3.4: New USB device found, idVendor=18d1, idProduct=4ee0, bcdDevice= 5.10
+[431147.589120] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[431147.589843] usb 2-4.3.4: Product: SM-I610
+[431147.590242] usb 2-4.3.4: Manufacturer: samsung
+[431147.590680] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[431161.179438] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431513.265536] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=54829 end=54830) time 413 us, min 2153, max 2159, scanline start 2146, end 2174
+[431520.366117] usb 2-4.3.4: USB disconnect, device number 52
+[431549.011813] usb 2-4.3.4: new SuperSpeed USB device number 53 using xhci_hcd
+[431549.030780] usb 2-4.3.4: New USB device found, idVendor=18d1, idProduct=4ee0, bcdDevice= 5.10
+[431549.031618] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[431549.032402] usb 2-4.3.4: Product: SM-I610
+[431549.032811] usb 2-4.3.4: Manufacturer: samsung
+[431549.033258] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[431567.865441] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=56467 end=56468) time 407 us, min 2153, max 2159, scanline start 2140, end 2167
+[431616.997046] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431650.810580] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431684.308629] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431714.394607] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431732.858636] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431799.506705] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431862.533693] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431885.787675] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431886.924660] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431887.488663] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431903.224670] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431903.508707] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431907.499689] Bluetooth: hci0: Unknown advertising packet type: 0x20
+[431908.935693] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431911.210715] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431912.922697] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[431918.211692] systemd-sysv-generator[487032]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431918.213903] systemd-sysv-generator[487032]: Please update package to include a native systemd unit file.
+[431918.216158] systemd-sysv-generator[487032]: ! This compatibility logic is deprecated, expect removal soon. !
+[431918.228311] systemd-sysv-generator[487032]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431918.229785] systemd-sysv-generator[487032]: Please update package to include a native systemd unit file.
+[431918.230830] systemd-sysv-generator[487032]: ! This compatibility logic is deprecated, expect removal soon. !
+[431918.231943] systemd-sysv-generator[487032]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431918.233423] systemd-sysv-generator[487032]: Please update package to include a native systemd unit file.
+[431918.234425] systemd-sysv-generator[487032]: ! This compatibility logic is deprecated, expect removal soon. !
+[431921.030852] systemd-sysv-generator[487220]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431921.032885] systemd-sysv-generator[487220]: Please update package to include a native systemd unit file.
+[431921.033837] systemd-sysv-generator[487220]: ! This compatibility logic is deprecated, expect removal soon. !
+[431921.044305] systemd-sysv-generator[487220]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431921.046400] systemd-sysv-generator[487220]: Please update package to include a native systemd unit file.
+[431921.047363] systemd-sysv-generator[487220]: ! This compatibility logic is deprecated, expect removal soon. !
+[431921.048569] systemd-sysv-generator[487220]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431921.050647] systemd-sysv-generator[487220]: Please update package to include a native systemd unit file.
+[431921.051601] systemd-sysv-generator[487220]: ! This compatibility logic is deprecated, expect removal soon. !
+[431933.423070] systemd-sysv-generator[487500]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431933.437868] systemd-sysv-generator[487500]: Please update package to include a native systemd unit file.
+[431933.438836] systemd-sysv-generator[487500]: ! This compatibility logic is deprecated, expect removal soon. !
+[431933.447857] systemd-sysv-generator[487500]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431933.449280] systemd-sysv-generator[487500]: Please update package to include a native systemd unit file.
+[431933.450293] systemd-sysv-generator[487500]: ! This compatibility logic is deprecated, expect removal soon. !
+[431933.451429] systemd-sysv-generator[487500]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431933.452903] systemd-sysv-generator[487500]: Please update package to include a native systemd unit file.
+[431933.453862] systemd-sysv-generator[487500]: ! This compatibility logic is deprecated, expect removal soon. !
+[431939.104520] systemd-sysv-generator[487738]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431939.106446] systemd-sysv-generator[487738]: Please update package to include a native systemd unit file.
+[431939.107408] systemd-sysv-generator[487738]: ! This compatibility logic is deprecated, expect removal soon. !
+[431939.121644] systemd-sysv-generator[487738]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431939.123106] systemd-sysv-generator[487738]: Please update package to include a native systemd unit file.
+[431939.124070] systemd-sysv-generator[487738]: ! This compatibility logic is deprecated, expect removal soon. !
+[431939.125277] systemd-sysv-generator[487738]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431939.127056] systemd-sysv-generator[487738]: Please update package to include a native systemd unit file.
+[431939.128027] systemd-sysv-generator[487738]: ! This compatibility logic is deprecated, expect removal soon. !
+[431948.569154] systemd-sysv-generator[488008]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431948.570797] systemd-sysv-generator[488008]: Please update package to include a native systemd unit file.
+[431948.571847] systemd-sysv-generator[488008]: ! This compatibility logic is deprecated, expect removal soon. !
+[431948.585103] systemd-sysv-generator[488008]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431948.586606] systemd-sysv-generator[488008]: Please update package to include a native systemd unit file.
+[431948.587655] systemd-sysv-generator[488008]: ! This compatibility logic is deprecated, expect removal soon. !
+[431948.588846] systemd-sysv-generator[488008]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[431948.590382] systemd-sysv-generator[488008]: Please update package to include a native systemd unit file.
+[431948.591342] systemd-sysv-generator[488008]: ! This compatibility logic is deprecated, expect removal soon. !
+[432044.742767] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432056.459735] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432060.170728] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432066.449773] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432067.887732] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432069.598754] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432080.140750] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432091.567792] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432097.031826] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432097.871763] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432101.015762] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432103.294772] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432103.921774] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432104.446776] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432108.440761] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432109.889761] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432112.751803] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432113.044873] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432113.607760] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432113.889775] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432120.478769] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432121.342818] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432121.637753] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432124.495781] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432126.785779] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432128.219423] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432131.386770] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432136.503773] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432139.647106] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432142.500805] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432145.068787] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432147.364782] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432154.776789] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432155.632808] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432156.207758] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432156.528931] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432156.780789] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432160.788805] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432161.087815] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432163.350100] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432169.904804] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432171.044803] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432172.472801] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432173.046981] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432174.764790] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432175.915789] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432178.186829] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432183.906809] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432185.915850] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432187.058838] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432188.484823] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432189.060821] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432193.069813] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432194.497782] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432199.055815] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432202.741823] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432205.597797] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432213.869803] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432219.040795] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432219.601799] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432221.038815] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432221.612795] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432223.320841] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432224.455794] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432225.032828] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432226.464832] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432228.465851] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432237.338510] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432239.616864] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432240.177818] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432241.620847] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432246.181831] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432248.196858] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432248.474836] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432249.906831] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432249.991835] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432255.919837] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432260.789839] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432262.219825] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432262.501869] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432265.081879] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432267.934875] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432274.815842] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432286.516894] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432290.816889] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432293.701836] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432295.089868] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432295.654868] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432296.227856] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432298.810872] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432301.239876] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432303.111867] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432307.141841] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432309.975854] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432313.121873] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432317.404031] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432318.555867] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432319.989894] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432321.996863] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432327.706873] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432328.004880] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432329.142857] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432330.305873] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432334.030871] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432335.163886] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432403.637906] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432462.056957] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432514.161030] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432548.788985] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432570.719287] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=173092 end=173093) time 432 us, min 2146, max 2159, scanline start 2131, end 2187
+[432795.861113] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432804.057165] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432821.193054] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[432917.150135] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433060.937213] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433098.227307] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433129.039221] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433129.609204] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433131.040221] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433132.189514] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433134.479198] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433135.054214] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433135.339225] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433158.579263] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433193.531301] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433213.582308] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433225.786277] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433250.442290] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433268.604325] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433269.691246] [UFW6 BLOCK INPUT]: IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:86:dd SRC=0064:ff9b:0000:0000:0000:0000:2282:8710 DST=2a00:79e0:2e68:0008:2594:9d54:f2aa:9934 LEN=72 TC=32 HOPLIMIT=44 FLOWLBL=0 PROTO=TCP SPT=443 DPT=42304 WINDOW=488 RES=0x00 ACK URGP=0 
+[433269.694272] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:86:dd SRC=0064:ff9b:0000:0000:0000:0000:2282:8710 DST=2a00:79e0:2e68:0008:2594:9d54:f2aa:9934 LEN=72 TC=32 HOPLIMIT=44 FLOWLBL=0 PROTO=TCP SPT=443 DPT=42304 WINDOW=488 RES=0x00 ACK URGP=0 
+[433302.949360] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433358.303340] usb 2-4.3.4: USB disconnect, device number 53
+[433386.553334] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433408.496361] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433447.986400] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433454.884376] usb 2-4.3.4: new SuperSpeed USB device number 54 using xhci_hcd
+[433454.905497] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[433454.906355] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[433454.907171] usb 2-4.3.4: Product: SAMSUNG_Android
+[433454.907655] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[433455.154389] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433525.168409] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433588.236428] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433598.233486] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433612.323463] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433627.743508] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433650.956438] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433699.897500] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433700.977508] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433701.247473] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433774.193512] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433777.388553] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433783.347553] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433788.201525] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433798.448555] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433827.608565] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433872.113548] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433953.036634] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433960.696577] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433962.133595] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433962.920653] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433963.844582] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433964.985563] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433966.420601] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433970.720575] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433971.854606] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433978.146606] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433980.419586] Bluetooth: hci0: Unknown advertising packet type: 0x20
+[433981.303583] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433981.566585] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433982.442603] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433985.871639] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433989.007576] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433989.270567] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433995.633627] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433996.493636] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[433997.279589] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434000.411575] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434000.696580] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434001.664628] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434003.254650] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434003.827584] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434004.391582] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434006.390581] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434007.533614] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434010.110610] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434013.245604] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434015.536589] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434015.825879] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434016.391590] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434020.113576] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434022.487647] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434022.687649] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434024.413610] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434024.695608] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434025.260635] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434026.126596] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434029.260616] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434030.923650] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434032.410611] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434094.938356] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=169.197.150.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=10037 DF PROTO=TCP SPT=443 DPT=52148 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[434095.226723] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=169.197.150.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=10038 DF PROTO=TCP SPT=443 DPT=52148 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[434095.511917] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=169.197.150.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=10039 DF PROTO=TCP SPT=443 DPT=52148 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[434096.120352] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=169.197.150.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=10040 DF PROTO=TCP SPT=443 DPT=52148 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[434097.320871] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=169.197.150.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=10041 DF PROTO=TCP SPT=443 DPT=52148 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[434112.753694] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434123.470690] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434128.045709] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434273.120735] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434278.391744] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434319.214760] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434322.528754] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434346.874793] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434350.372778] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434356.652274] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=280248 end=280249) time 818 us, min 2146, max 2159, scanline start 2065, end 2173
+[434357.528771] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434393.566567] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=141238 end=141239) time 824 us, min 2153, max 2159, scanline start 2107, end 2163
+[434397.382840] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434444.588869] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434460.617844] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434476.933807] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434478.922819] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434531.502801] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=290739 end=290740) time 421 us, min 2146, max 2159, scanline start 2120, end 2175
+[434534.790868] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434678.787941] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434696.737893] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434755.647970] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434773.373956] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434777.096968] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434793.011202] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434793.576958] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434793.847967] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434812.989949] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434816.499029] Bluetooth: hci0: Unknown advertising packet type: 0x20
+[434855.339989] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434899.165957] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434901.456071] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434902.887978] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434908.303990] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434910.031013] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434911.164986] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434912.044009] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434912.589026] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434916.046950] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434923.948027] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[434931.099033] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435000.514069] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435040.400075] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435046.966070] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435071.307057] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435093.855696] usb 2-4.3.4: USB disconnect, device number 54
+[435094.155441] usb 2-4.3.4: new SuperSpeed USB device number 55 using xhci_hcd
+[435094.192959] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[435094.193898] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[435094.194695] usb 2-4.3.4: Product: SAMSUNG_Android
+[435094.195174] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[435094.474097] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435102.987149] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435107.322098] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435107.888088] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435109.906115] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435159.219149] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435171.987106] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435336.193220] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435340.736225] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435358.380200] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435362.491219] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435364.411167] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435375.536275] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435394.409208] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435432.244246] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435442.253211] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435508.794913] systemd-sysv-generator[522624]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[435508.797321] systemd-sysv-generator[522624]: Please update package to include a native systemd unit file.
+[435508.798265] systemd-sysv-generator[522624]: ! This compatibility logic is deprecated, expect removal soon. !
+[435508.812466] systemd-sysv-generator[522624]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[435508.813960] systemd-sysv-generator[522624]: Please update package to include a native systemd unit file.
+[435508.815115] systemd-sysv-generator[522624]: ! This compatibility logic is deprecated, expect removal soon. !
+[435508.816247] systemd-sysv-generator[522624]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[435508.817742] systemd-sysv-generator[522624]: Please update package to include a native systemd unit file.
+[435508.818682] systemd-sysv-generator[522624]: ! This compatibility logic is deprecated, expect removal soon. !
+[435658.339375] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435751.691421] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435765.714414] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435824.086448] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435865.448457] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435865.988415] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435872.556422] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435890.485452] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435894.072452] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435918.845497] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435977.800078] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=188765 end=188766) time 414 us, min 2153, max 2159, scanline start 2147, end 2167
+[435977.803821] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=377517 end=377518) time 1268 us, min 2146, max 2159, scanline start 2046, end 2168
+[435982.874494] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[435987.191490] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436002.945472] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436030.417499] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436057.869922] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=382321 end=382322) time 418 us, min 2146, max 2159, scanline start 2124, end 2179
+[436061.641533] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436080.914441] systemd-sysv-generator[529785]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[436080.920605] systemd-sysv-generator[529785]: Please update package to include a native systemd unit file.
+[436080.921543] systemd-sysv-generator[529785]: ! This compatibility logic is deprecated, expect removal soon. !
+[436080.933357] systemd-sysv-generator[529785]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[436080.934803] systemd-sysv-generator[529785]: Please update package to include a native systemd unit file.
+[436080.935734] systemd-sysv-generator[529785]: ! This compatibility logic is deprecated, expect removal soon. !
+[436080.936838] systemd-sysv-generator[529785]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[436080.938301] systemd-sysv-generator[529785]: Please update package to include a native systemd unit file.
+[436080.940291] systemd-sysv-generator[529785]: ! This compatibility logic is deprecated, expect removal soon. !
+[436094.848088] usb 2-4.3.4: USB disconnect, device number 55
+[436099.211540] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436111.881511] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436143.227734] usb 2-4.3.4: new SuperSpeed USB device number 56 using xhci_hcd
+[436143.245838] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[436143.246684] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[436143.247654] usb 2-4.3.4: Product: SAMSUNG_Android
+[436143.248162] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[436158.648550] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436167.552174] usb 2-4.3.4: USB disconnect, device number 56
+[436167.890574] usb 2-4.3.4: new SuperSpeed USB device number 57 using xhci_hcd
+[436167.908291] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[436167.909160] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[436167.909949] usb 2-4.3.4: Product: SAMSUNG_Android
+[436167.910426] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[436172.214527] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436172.498599] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436172.785554] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436175.354505] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436175.639545] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436176.213504] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436178.787530] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436179.367515] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436183.347554] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436184.487541] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436188.236540] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436189.349522] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436189.631525] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436191.627560] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436195.076549] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436195.353587] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436199.915557] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436200.478541] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436200.768548] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436201.332526] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436203.622541] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436206.199552] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436206.762529] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436207.902548] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436209.055543] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436211.919559] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436213.622587] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436227.072564] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436228.469560] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436228.749553] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436230.179543] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436281.540587] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436286.405629] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436293.682862] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436319.497637] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436321.038740] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436323.351702] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436324.713663] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436330.481636] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436376.805676] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436380.512889] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436391.137648] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436393.620004] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=402466 end=402467) time 814 us, min 2146, max 2159, scanline start 2057, end 2112
+[436413.586657] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436444.859694] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436449.364711] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436450.266794] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436519.116688] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436523.264752] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436567.953959] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=412926 end=412927) time 428 us, min 2146, max 2159, scanline start 2123, end 2179
+[436599.385735] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436601.115802] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436650.077831] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436674.478860] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436676.789798] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436678.576536] usb 2-4.3.4: USB disconnect, device number 57
+[436698.955808] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436702.148815] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436704.694801] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436727.351216] usb 2-4.3.4: new SuperSpeed USB device number 58 using xhci_hcd
+[436727.375821] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[436727.376672] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[436727.377429] usb 2-4.3.4: Product: SAMSUNG_Android
+[436727.377902] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[436743.946835] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436752.944333] usb 2-4.3.4: USB disconnect, device number 58
+[436753.331010] usb 2-4.3.4: new SuperSpeed USB device number 59 using xhci_hcd
+[436753.358209] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[436753.359193] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[436753.359943] usb 2-4.3.4: Product: SAMSUNG_Android
+[436753.360420] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[436898.723934] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436904.757892] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[436996.976923] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437000.855189] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437045.920345] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=441604 end=441605) time 419 us, min 2146, max 2159, scanline start 2104, end 2160
+[437077.574990] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437112.120952] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437170.301585] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=224540 end=224541) time 414 us, min 2153, max 2159, scanline start 2142, end 2170
+[437181.123989] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437222.271284] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=452185 end=452186) time 431 us, min 2146, max 2159, scanline start 2104, end 2161
+[437240.891027] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437377.468082] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437388.848139] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437423.343090] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437442.350751] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=38.91.45.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=33053 DF PROTO=TCP SPT=443 DPT=46956 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[437442.629114] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=38.91.45.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=33054 DF PROTO=TCP SPT=443 DPT=46956 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[437442.909152] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=38.91.45.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=33055 DF PROTO=TCP SPT=443 DPT=46956 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[437443.476655] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=38.91.45.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=33056 DF PROTO=TCP SPT=443 DPT=46956 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[437444.629744] [UFW BLOCK] IN=wlp0s20f3 OUT= MAC=40:1c:83:ca:d1:13:00:c0:ba:be:ca:fe:08:00 SRC=38.91.45.7 DST=100.72.60.113 LEN=79 TOS=0x00 PREC=0x60 TTL=38 ID=33057 DF PROTO=TCP SPT=443 DPT=46956 WINDOW=11 RES=0x00 ACK PSH URGP=0 
+[437485.570175] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437506.217146] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437520.000167] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437521.368147] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437557.100175] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437591.658212] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437603.114225] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437605.318186] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437615.345256] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437627.487946] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=476498 end=476499) time 824 us, min 2146, max 2159, scanline start 2082, end 2190
+[437643.400560] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=238733 end=238734) time 422 us, min 2153, max 2159, scanline start 2145, end 2174
+[437681.930220] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437687.992197] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437718.567056] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=240988 end=240989) time 1257 us, min 2153, max 2159, scanline start 2079, end 2107
+[437746.485273] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437747.734104] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=241863 end=241864) time 856 us, min 2153, max 2159, scanline start 2130, end 2189
+[437750.287247] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437751.717217] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437760.028290] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437771.541241] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437780.084339] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437850.557316] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437927.560310] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437928.590627] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437931.171347] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437966.056352] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[437993.156701] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=498438 end=498439) time 1669 us, min 2146, max 2159, scanline start 2103, end 123
+[437993.271073] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=498445 end=498446) time 417 us, min 2146, max 2159, scanline start 2134, end 2188
+[437997.067932] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=249343 end=249344) time 854 us, min 2153, max 2159, scanline start 2131, end 2189
+[438007.067479] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=249643 end=249644) time 798 us, min 2153, max 2159, scanline start 2106, end 2160
+[438015.088387] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=499754 end=499755) time 897 us, min 2146, max 2159, scanline start 2105, end 17
+[438048.232416] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438049.650363] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438054.230436] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438062.267366] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438134.433942] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=253464 end=253465) time 418 us, min 2153, max 2159, scanline start 2143, end 2171
+[438144.810423] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438248.381438] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438323.228481] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438345.542584] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438369.276522] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438435.973627] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438456.560617] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438529.514618] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438559.535585] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438564.644592] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438645.338082] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=537569 end=537570) time 411 us, min 2146, max 2159, scanline start 2132, end 2187
+[438653.267507] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=269029 end=269030) time 427 us, min 2153, max 2159, scanline start 2149, end 2150
+[438679.382666] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438707.976664] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438739.348717] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438775.367678] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438778.572707] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438840.633982] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=274650 end=274651) time 435 us, min 2153, max 2159, scanline start 2131, end 2132
+[438865.608748] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438874.248737] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[438901.097804] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439004.561093] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439078.916855] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439081.339802] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439083.769797] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439083.904800] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439092.410861] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439097.540815] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439132.811876] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439135.070835] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439146.251822] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439148.570824] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439153.160871] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439156.670930] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439173.680942] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439197.980910] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439231.259924] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439287.618865] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439317.568002] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439396.162025] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439433.175974] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439438.302022] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439439.435930] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439440.017996] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439441.153871] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439441.426935] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439442.313593] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439444.319975] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439447.273019] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439448.696035] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439449.261947] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439450.695939] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439454.964995] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439455.828010] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439457.257965] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439463.265029] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439463.545957] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439467.442988] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439468.705047] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439473.004975] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439475.012990] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439475.583989] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439477.023017] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439497.413041] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439519.357061] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439533.889985] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439588.404209] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439604.064092] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439605.684082] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439614.352078] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439677.504087] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439691.004095] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439710.984170] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439712.334105] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439729.884160] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439732.044136] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439748.952130] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439765.539163] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439770.654171] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439785.775152] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439792.525125] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439826.815191] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439880.260205] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439885.945497] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439891.256172] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439896.176132] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439898.943207] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439903.609250] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439910.515261] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439931.035268] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439942.375299] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439943.185244] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439966.579292] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439974.544242] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[439999.039251] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440002.045303] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440038.395296] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440138.870407] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440192.537363] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440192.823342] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440227.935399] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440233.046364] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440240.202336] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440306.874369] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440319.185333] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440409.200484] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440471.954442] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440474.441431] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440500.591442] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440501.691452] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440546.585443] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440587.064549] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440635.153541] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440654.829533] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440661.999486] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440681.233525] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440682.806396] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=659817 end=659818) time 418 us, min 2146, max 2159, scanline start 2142, end 2197
+[440770.574623] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440800.372563] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440819.447805] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440850.256619] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440877.214549] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440881.507614] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440882.910663] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440888.350662] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440893.192661] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440900.907607] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440902.900616] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440903.756573] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440906.898619] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440910.916627] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440918.609585] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440920.251679] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440924.038625] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440925.755657] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440926.039631] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440927.163647] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440927.763635] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440932.330625] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440939.189569] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440939.766667] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440940.050638] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440942.636581] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440943.192634] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440950.927631] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440951.781704] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440957.774644] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440961.825631] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440965.490649] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[440967.500628] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441041.943708] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441071.008755] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441075.249713] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441081.453737] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441102.076776] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441108.927737] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441249.293860] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441262.041749] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441297.274800] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441357.224876] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441380.963852] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441464.863934] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441471.463880] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441521.358853] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441574.505939] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441577.742064] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441604.388927] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441660.185995] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441729.635036] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441736.023019] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441833.818024] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441865.138033] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[441921.502044] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442081.775127] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442131.575187] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=18914 end=18915) time 1257 us, min 2153, max 2159, scanline start 2114, end 2199
+[442171.267220] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442182.895215] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442207.081211] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442208.456239] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442245.299195] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442260.155234] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442263.286212] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442320.974721] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=24596 end=24597) time 424 us, min 2153, max 2159, scanline start 2136, end 2165
+[442328.583245] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442343.792336] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442415.467255] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442418.495303] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442443.668332] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442558.512314] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442561.746881] usb 2-4.3.4: USB disconnect, device number 59
+[442570.072306] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442610.256942] usb 2-4.3.4: new SuperSpeed USB device number 60 using xhci_hcd
+[442610.278824] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[442610.279671] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[442610.280458] usb 2-4.3.4: Product: SAMSUNG_Android
+[442610.280930] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[442627.427360] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442632.573382] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442637.172411] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442639.283918] usb 2-4.3.4: USB disconnect, device number 60
+[442639.491941] usb 2-4.3.4: new SuperSpeed USB device number 61 using xhci_hcd
+[442639.517396] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[442639.518265] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[442639.519005] usb 2-4.3.4: Product: SAMSUNG_Android
+[442639.519490] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[442644.798369] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442649.021346] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442676.491431] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442697.134219] systemd-sysv-generator[593265]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442697.136406] systemd-sysv-generator[593265]: Please update package to include a native systemd unit file.
+[442697.137324] systemd-sysv-generator[593265]: ! This compatibility logic is deprecated, expect removal soon. !
+[442697.145431] systemd-sysv-generator[593265]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442697.146891] systemd-sysv-generator[593265]: Please update package to include a native systemd unit file.
+[442697.147846] systemd-sysv-generator[593265]: ! This compatibility logic is deprecated, expect removal soon. !
+[442697.148903] systemd-sysv-generator[593265]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442697.150400] systemd-sysv-generator[593265]: Please update package to include a native systemd unit file.
+[442697.151314] systemd-sysv-generator[593265]: ! This compatibility logic is deprecated, expect removal soon. !
+[442699.453357] systemd-sysv-generator[593524]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442699.454929] systemd-sysv-generator[593524]: Please update package to include a native systemd unit file.
+[442699.456022] systemd-sysv-generator[593524]: ! This compatibility logic is deprecated, expect removal soon. !
+[442699.464193] systemd-sysv-generator[593524]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442699.465712] systemd-sysv-generator[593524]: Please update package to include a native systemd unit file.
+[442699.466633] systemd-sysv-generator[593524]: ! This compatibility logic is deprecated, expect removal soon. !
+[442699.467719] systemd-sysv-generator[593524]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442699.469181] systemd-sysv-generator[593524]: Please update package to include a native systemd unit file.
+[442699.470094] systemd-sysv-generator[593524]: ! This compatibility logic is deprecated, expect removal soon. !
+[442701.512152] systemd-sysv-generator[593727]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442701.513829] systemd-sysv-generator[593727]: Please update package to include a native systemd unit file.
+[442701.514857] systemd-sysv-generator[593727]: ! This compatibility logic is deprecated, expect removal soon. !
+[442701.522513] systemd-sysv-generator[593727]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442701.524018] systemd-sysv-generator[593727]: Please update package to include a native systemd unit file.
+[442701.524934] systemd-sysv-generator[593727]: ! This compatibility logic is deprecated, expect removal soon. !
+[442701.525982] systemd-sysv-generator[593727]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442701.527420] systemd-sysv-generator[593727]: Please update package to include a native systemd unit file.
+[442701.528367] systemd-sysv-generator[593727]: ! This compatibility logic is deprecated, expect removal soon. !
+[442703.356649] systemd-sysv-generator[593914]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442703.358211] systemd-sysv-generator[593914]: Please update package to include a native systemd unit file.
+[442703.359133] systemd-sysv-generator[593914]: ! This compatibility logic is deprecated, expect removal soon. !
+[442703.367984] systemd-sysv-generator[593914]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442703.369521] systemd-sysv-generator[593914]: Please update package to include a native systemd unit file.
+[442703.370543] systemd-sysv-generator[593914]: ! This compatibility logic is deprecated, expect removal soon. !
+[442703.371636] systemd-sysv-generator[593914]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442703.373173] systemd-sysv-generator[593914]: Please update package to include a native systemd unit file.
+[442703.374107] systemd-sysv-generator[593914]: ! This compatibility logic is deprecated, expect removal soon. !
+[442705.838891] systemd-sysv-generator[594102]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442705.840873] systemd-sysv-generator[594102]: Please update package to include a native systemd unit file.
+[442705.842510] systemd-sysv-generator[594102]: ! This compatibility logic is deprecated, expect removal soon. !
+[442705.856420] systemd-sysv-generator[594102]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442705.857867] systemd-sysv-generator[594102]: Please update package to include a native systemd unit file.
+[442705.858808] systemd-sysv-generator[594102]: ! This compatibility logic is deprecated, expect removal soon. !
+[442705.860086] systemd-sysv-generator[594102]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442705.861579] systemd-sysv-generator[594102]: Please update package to include a native systemd unit file.
+[442705.862539] systemd-sysv-generator[594102]: ! This compatibility logic is deprecated, expect removal soon. !
+[442711.635579] systemd-sysv-generator[594442]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442711.637232] systemd-sysv-generator[594442]: Please update package to include a native systemd unit file.
+[442711.638186] systemd-sysv-generator[594442]: ! This compatibility logic is deprecated, expect removal soon. !
+[442711.657729] systemd-sysv-generator[594442]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442711.659169] systemd-sysv-generator[594442]: Please update package to include a native systemd unit file.
+[442711.660237] systemd-sysv-generator[594442]: ! This compatibility logic is deprecated, expect removal soon. !
+[442711.661434] systemd-sysv-generator[594442]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442711.662934] systemd-sysv-generator[594442]: Please update package to include a native systemd unit file.
+[442711.664640] systemd-sysv-generator[594442]: ! This compatibility logic is deprecated, expect removal soon. !
+[442716.474244] systemd-sysv-generator[594726]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442716.476018] systemd-sysv-generator[594726]: Please update package to include a native systemd unit file.
+[442716.476978] systemd-sysv-generator[594726]: ! This compatibility logic is deprecated, expect removal soon. !
+[442716.493326] systemd-sysv-generator[594726]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442716.494804] systemd-sysv-generator[594726]: Please update package to include a native systemd unit file.
+[442716.496138] systemd-sysv-generator[594726]: ! This compatibility logic is deprecated, expect removal soon. !
+[442716.497360] systemd-sysv-generator[594726]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442716.498846] systemd-sysv-generator[594726]: Please update package to include a native systemd unit file.
+[442716.499886] systemd-sysv-generator[594726]: ! This compatibility logic is deprecated, expect removal soon. !
+[442727.329569] systemd-sysv-generator[595161]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442727.331179] systemd-sysv-generator[595161]: Please update package to include a native systemd unit file.
+[442727.332160] systemd-sysv-generator[595161]: ! This compatibility logic is deprecated, expect removal soon. !
+[442727.344223] systemd-sysv-generator[595161]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442727.345654] systemd-sysv-generator[595161]: Please update package to include a native systemd unit file.
+[442727.346581] systemd-sysv-generator[595161]: ! This compatibility logic is deprecated, expect removal soon. !
+[442727.347912] systemd-sysv-generator[595161]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442727.349403] systemd-sysv-generator[595161]: Please update package to include a native systemd unit file.
+[442727.350376] systemd-sysv-generator[595161]: ! This compatibility logic is deprecated, expect removal soon. !
+[442737.360426] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442738.673468] systemd-sysv-generator[596069]: SysV service '/etc/init.d/endpoint-verification' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442738.676520] systemd-sysv-generator[596069]: Please update package to include a native systemd unit file.
+[442738.677596] systemd-sysv-generator[596069]: ! This compatibility logic is deprecated, expect removal soon. !
+[442738.692447] systemd-sysv-generator[596069]: SysV service '/etc/init.d/ssh' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442738.693889] systemd-sysv-generator[596069]: Please update package to include a native systemd unit file.
+[442738.694823] systemd-sysv-generator[596069]: ! This compatibility logic is deprecated, expect removal soon. !
+[442738.696045] systemd-sysv-generator[596069]: SysV service '/etc/init.d/openipmi' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[442738.697804] systemd-sysv-generator[596069]: Please update package to include a native systemd unit file.
+[442738.698759] systemd-sysv-generator[596069]: ! This compatibility logic is deprecated, expect removal soon. !
+[442788.592521] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[442846.875476] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe A (start=40373 end=40374) time 833 us, min 2153, max 2159, scanline start 2122, end 2178
+[442846.877063] i915 0000:00:02.0: [drm] *ERROR* Atomic update failure on pipe B (start=80733 end=80734) time 267 us, min 2146, max 2159, scanline start 2135, end 2170
+[442887.037493] Bluetooth: hci0: Unknown advertising packet type: 0x40
+[443014.579367] usb 2-4.3.4: USB disconnect, device number 61
+[443062.716139] usb 2-4.3.4: new SuperSpeed USB device number 62 using xhci_hcd
+[443062.757124] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[443062.762964] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[443062.773970] usb 2-4.3.4: Product: SAMSUNG_Android
+[443062.774444] usb 2-4.3.4: SerialNumber: R32X8000YAM
+[443089.331097] usb 2-4.3.4: USB disconnect, device number 62
+[443089.699302] usb 2-4.3.4: new SuperSpeed USB device number 63 using xhci_hcd
+[443089.725883] usb 2-4.3.4: New USB device found, idVendor=04e8, idProduct=6860, bcdDevice= 5.10
+[443089.726716] usb 2-4.3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[443089.727470] usb 2-4.3.4: Product: SAMSUNG_Android
+[443089.727938] usb 2-4.3.4: SerialNumber: R32X8000YAM

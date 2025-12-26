@@ -1,0 +1,22 @@
+w	Write mode.	Opens the file for writing. Creates a new file or truncates the existing file.
+wb	Write in binary mode.	Opens the file for writing binary data. Creates a new file or truncates the existing file.
+w+	Write and read mode.	Opens the file for both writing and reading. Creates a new file or truncates the existing file.
+wb+	Write and read in binary mode.	Opens the file for both writing and reading binary data. Creates a new file or truncates the existing file.
+a	Append mode.	Opens the file for appending data. Creates a new file if it doesn't exist.
+ab	Append in binary mode.	Opens the file for appending binary data. Creates a new file if it doesn't exist.
+a+	Append and read mode.	Opens the file for appending and reading. Creates a new file if it doesn't exist.
+ab+	Append and read in binary mode.	Opens the file for appending and reading binary data. Creates a new file if it doesn't exist.
+x	Exclusive creation mode.	Creates a new file. Raises an error if the file already exists.
+xb	Exclusive creation in binary mode.	Creates a new binary file. Raises an error if the file already exists.
+x+	Exclusive creation with read and write mode.	Creates a new file for reading and writing. Raises an error if the file exists.
+xb+	Exclusive creation with read and write in binary mode.	Creates a new binary file for reading and writing. Raises an error if the file exists.
+
+Read the file in different ways:
+read()  Read from the cursor to the end of the file, return the contents as a String
+read(5)  Read the next 5 characters starting from the cursor (and move the cursor)
+readlines()  Read from the cursor to the end of the file, return the contents as a list of String, where each String is a single line in the file (splits the text up by line).
+readline() Read from the cursor up to and including the next line break character. Returns a string.
+
+seek(character_number)   Seek to the character_number-th character, where the first character in the file is the zero-th character   
+seek(0) – Rewind the cursor to the beginning of the file
+

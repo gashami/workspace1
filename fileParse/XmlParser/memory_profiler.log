@@ -1,0 +1,12 @@
+Filename: /home/demissew/workspace/python/XmlParse/parsesmlFile.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    49     22.0 MiB     22.0 MiB           1   @profile(stream=fp)
+    50                                         def my_func():
+    51     29.6 MiB      7.6 MiB           1      a = [1] * (10**6)
+    52     29.8 MiB      0.1 MiB           1      b = [2] * (2 * 10 **4)
+    53     29.8 MiB      0.0 MiB           1      del b
+    54     29.8 MiB      0.0 MiB           1      return a
+
+
